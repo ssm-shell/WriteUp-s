@@ -1,0 +1,12 @@
+# ffuf -u http://192.168.2.154/FUZZ -w dicc.txt -e .php,.txt,.bak,.zip -mc 200,301,302,403
+# значимые находки (403 на .ht* / server-status — шум, опущены)
+
+200  /assets/        directory listing (erk.css)
+200  /uploads/       directory listing (чужие шеллы на общем стенде)
+301  /statements  -> /statements/
+200  /statements/    directory listing -> import.php (точка входа)
+200  /index.php
+302  /login.php
+302  /logout.php
+302  /report.php
+200  /fjd/           операторский портал F_JadeDragon (брифинг)
