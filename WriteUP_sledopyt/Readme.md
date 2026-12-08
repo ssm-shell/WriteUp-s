@@ -104,8 +104,6 @@ WHERE cache_key = '6758d40d50a5ef852f02356c60925aebf7edda2b';
 python poc_trace.py tracker.zip --preview-out scans/preview_1881.png
 ~~~
 
-![Восстановленная миниатюра с Chat ID 1881](scans/preview_1881.png)
-
 Текст на ней:
 
 ~~~text
